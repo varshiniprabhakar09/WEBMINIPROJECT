@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>The Royal Table | Restaurant</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #171717;
+            color: #f5ead8;
+            font-family: Georgia, serif;
+        }
+
+        /* Navigation */
+
+        .navbar {
+            background-color: #101010;
+            padding: 25px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #b89555;
+        }
+
+        .logo {
+            color: #d6b36a;
+            font-size: 30px;
+            letter-spacing: 3px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 16px;
+        }
+
+        .navbar a:hover {
+            color: #d6b36a;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            height: 550px;
+
+            background-image: linear-gradient(
+                rgba(0,0,0,0.55),
+                rgba(0,0,0,0.65)
+            ),
+            url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4");
+
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding-top: 160px;
+        }
+
+        .hero h1 {
+            font-size: 65px;
+            color: #f1d49b;
+            letter-spacing: 4px;
+        }
+
+        .hero p {
+            font-size: 21px;
+            margin-top: 20px;
+            color: white;
+        }
+
+        .hero a {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 14px 35px;
+            background-color: #c5a15b;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* About Section */
+
+        .about {
+            text-align: center;
+            padding: 75px 15%;
+        }
+
+        .about h2 {
+            color: #d6b36a;
+            font-size: 36px;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #c9c1b5;
+        }
+
+        /* Menu Section */
+
+        .menu {
+            padding: 60px 8%;
+            background-color: #211f1c;
+            text-align: center;
+        }
+
+        .menu h2 {
+            font-size: 40px;
+            color: #d6b36a;
+            margin-bottom: 15px;
+        }
+
+        .subtitle {
+            color: #c9c1b5;
+            margin-bottom: 40px;
+        }
+
+        .category {
+            margin-top: 55px;
+        }
+
+        .category h3 {
+            color: #d6b36a;
+            font-size: 30px;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #75603d;
+            padding-bottom: 15px;
+        }
+
+        .food-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .food-card {
+            background-color: #151515;
+            width: 280px;
+            border: 1px solid #75603d;
+            padding-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .food-card:hover {
+            border-color: #d6b36a;
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .food-card h4 {
+            color: #e2c17e;
+            font-size: 23px;
+            margin: 18px 0 10px;
+        }
+
+        .food-card p {
+            color: #bdb5a9;
+            padding: 0 15px;
+            line-height: 1.5;
+        }
+
+        .price {
+            color: #d6b36a;
+            font-size: 20px;
+            margin-top: 15px;
+        }
+
+        /* Special Section */
+
+        .special {
+            padding: 70px 10%;
+            text-align: center;
+        }
+
+        .special h2 {
+            color: #d6b36a;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .special p {
+            color: #c9c1b5;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        /* Contact Section */
+
+        .contact {
+            background-color: #211f1c;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: #d6b36a;
+            font-size: 35px;
+            margin-bottom: 25px;
+        }
+
+        .contact p {
+            color: #d0c7b9;
+            font-size: 18px;
+            margin: 12px;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #101010;
+            text-align: center;
+            padding: 25px;
+            color: #b89555;
+            border-top: 1px solid #75603d;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <!-- Navigation -->
+
+    <div class="navbar">
+
+        <h1 class="logo">THE ROYAL TABLE</h1>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </div>
+
+
+    <!-- Home Section -->
+
+    <div class="hero" id="home">
+
+        <h1>THE ROYAL TABLE</h1>
+
+        <p>Where Fine Dining Meets Royal Elegance</p>
+
+        <a href="#menu">EXPLORE OUR MENU</a>
+
+    </div>
+
+
+    <!-- About Section -->
+
+    <div class="about" id="about">
+
+        <h2>Our Story</h2>
+
+        <p>
+            Welcome to The Royal Table, where every meal is
+            a celebration of taste and tradition. We bring
+            together authentic flavours, fresh ingredients
+            and elegant dining to create an unforgettable
+            experience. Enjoy delicious food in a beautiful
+            and peaceful atmosphere.
+        </p>
+
+    </div>
+
+
+    <!-- Menu Section -->
+
+    <div class="menu" id="menu">
+
+        <h2>Our Special Menu</h2>
+
+        <p class="subtitle">
+            Discover our chef's carefully selected dishes.
+        </p>
+
+
+        <!-- Starters -->
+
+        <div class="category">
+
+            <h3>STARTERS</h3>
+
+            <div class="food-container">
+
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468">
+
+                    <h4>Chicken Kebab</h4>
+
+                    <p>
+                        Delicious grilled chicken with special spices.
+                    </p>
+
+                    <div class="price">₹249</div>
+
+                </div>
+
+
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877">
+
+                    <h4>French Fries</h4>
+
+                    <p>
+                        Crispy golden fries with tasty seasoning.
+                    </p>
+
+                    <div class="price">₹149</div>
+
+                </div>
+
+
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+
+                    <h4>Veg Spring Rolls</h4>
+
+                    <p>
+                        Crispy rolls filled with fresh vegetables.
+                    </p>
+
+                    <div class="price">₹179</div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Main Course -->
+
+        <div class="category">
+
+            <h3>MAIN COURSE</h3>
+
+            <div class="food-container">
+
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+
+                    <h4>Classic Burger</h4>
+
+                    <p>
+                        Juicy grilled burger with fresh vegetables and sauce.
+                    </p>
+
+                    <div class="price">₹249</div>
+
+                </div>
+
+
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601">
+
+                    <h4>Italian Pasta</h4>
+
+                    <p>
+                        Delicious Italian pasta with creamy sauce and herbs.
+                    </p>
+
+                    <div class="price">₹299</div>
+
+                </div>
+
+
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591">
+
+                    <h4>Italian Pizza</h4>
+
+                    <p>
+                        Freshly baked pizza topped with cheese and vegetables.
+                    </p>
+
+                    <div class="price">₹349</div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Desserts -->
+
+        <div class="category">
+
+            <h3>DESSERTS</h3>
+
+            <div class="food-container">
+
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587">
+
+                    <h4>Chocolate Cake</h4>
+
+                    <p>
+                        Rich chocolate cake with delicious creamy frosting.
+                    </p>
+
+                    <div class="price">₹199</div>
+
+                </div>
+
+
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb">
+
+                    <h4>Ice Cream</h4>
+
+                    <p>
+                        Delicious ice cream with rich and creamy flavours.
+                    </p>
+
+                    <div class="price">₹129</div>
+
+                </div>
+
+
+                <div class="food-card">
+
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777">
+
+                    <h4>Strawberry Dessert</h4>
+
+                    <p>
+                        Fresh strawberries served with creamy sweetness.
+                    </p>
+
+                    <div class="price">₹179</div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Special Section -->
+
+    <div class="special">
+
+        <h2>A Taste Worth Remembering</h2>
+
+        <p>
+            Great food, beautiful ambience and warm hospitality.
+            Experience the perfect combination of luxury and
+            flavour at The Royal Table.
+        </p>
+
+    </div>
+
+
+    <!-- Contact Section -->
+
+    <div class="contact" id="contact">
+
+        <h2>Visit Us</h2>
+
+        <p>Address: MG Road, Vijayawada, Andhra Pradesh</p>
+
+        <p>Phone: +91 98765 43210</p>
+
+        <p>Email: theroyaltable@gmail.com</p>
+
+        <p>Opening Hours: 11:00 AM - 10:30 PM</p>
+
+    </div>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 The Royal Table. All Rights Reserved.</p>
+
+        <p>Crafted with Elegance & Passion.</p>
+
+    </footer>
+
+</body>
+
+</html>
